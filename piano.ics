@@ -779,4 +779,165 @@ DESCRIPTION:Analisi della settimana
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-0@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261123T130000Z
+DTEND:20261123T134500Z
+SUMMARY:Ultimo giro offerta fondatori
+DESCRIPTION:1. Onda Marina (ha riaperto la demo): messaggio-onda-marina.txt
+ \n2. Telefonata\, se c'è il numero: Benvenuti al Sud\, La Casa di Zia Mic
+ hè\, Il Camerone (telefonata.txt)\n3. Tutte le altre demo attive (13 in t
+ utto): messaggio-ultimi-giorni.txt\nPrima controlla nel pannello che ogni 
+ demo sia aperta (+7 giorni se serve).\n\nONDA MARINA:\nCiao! L'offerta a 4
+ 9 € per attivare la guida di Onda Marina scade lunedì 30 🙂 Vuoi che 
+ te la attivi? Le modifiche le facciamo con un vocale: ti basta un minuto\,
+  al resto penso io.\n\nTUTTE LE ALTRE:\nCiao! Ultimi giorni per l'offerta 
+ fondatori 🙂 Fino a lunedì 30 novembre il pacchetto Completo è a 49 
+ € invece di 69 €: una volta sola\, 2 anni online inclusi e 14 giorni d
+ i modifiche.\n\nLa guida di [nome della casa] è già pronta qui: [link de
+ lla demo]\n\nSe vuoi la attivo io\, così è pronta per gli ospiti delle f
+ este 🎄\n\nCartella iCloud: Benvenuto ospite GUIDA project > Social > Se
+ ttimana 23-29 novembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giro offerta fondatori
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-1@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261124T170000Z
+DTEND:20261124T173000Z
+RRULE:FREQ=DAILY;COUNT=5
+SUMMARY:Nuovi follower + 2 demo pronte
+DESCRIPTION:SE DAL PROFILO NON SI CAPISCE SE HA UNA CASA\nCiao [nome]! Graz
+ ie per averci seguito 🙂 Hai una casa vacanze o un B&B? Dimmi quale e ti
+  preparo gratis la guida digitale della tua casa: la guardi e decidi tu.\n
+ \nFino al 30 novembre\, se ti piace\, il pacchetto Completo è a 49 € in
+ vece di 69 €.\n\nSE DAL PROFILO SI VEDE LA CASA\nCiao [nome]! Grazie per
+  averci seguito 🙂 Ho visto [nome della casa]: ti va se ti preparo grati
+ s la guida digitale per i tuoi ospiti? La guardi e decidi tu. Fino al 30 n
+ ovembre\, se ti piace\, il Completo è a 49 € invece di 69 €.\n\nCarte
+ lla iCloud: Benvenuto ospite GUIDA project > Social > Settimana 23-29 nove
+ mbre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuovi follower + 2 demo pronte
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-2@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261125T183000Z
+DTEND:20261125T184500Z
+SUMMARY:Reel POV mezzanotte (IG + FB)
+DESCRIPTION:reel-pov-mezzanotte.mp4 + copertina\n\nINSTAGRAM:\nPOV: l'ospit
+ e arriva a mezzanotte ✈️ Volo in ritardo\, portone chiuso\, codice del
+ la cassetta… e tu già a letto.\n\nCon la guida digitale entra da solo a
+  qualsiasi ora: istruzioni passo passo e anche il video dell'ingresso.\n\n
+ Da 29 €\, una volta sola. Scrivimi in privato e ti preparo gratis la dem
+ o della tua casa.\n\n#casavacanze #affittibrevi #hostitaliani #airbnbitali
+ a #guidadigitale\n\nFACEBOOK:\nPOV: l'ospite arriva a mezzanotte ✈️ Vo
+ lo in ritardo\, portone chiuso\, codice della cassetta… e tu già a lett
+ o.\n\nCon la guida digitale entra da solo a qualsiasi ora: istruzioni pass
+ o passo e anche il video dell'ingresso.\n\nDa 29 €\, una volta sola. Scr
+ ivimi in privato e ti preparo gratis la demo della tua casa: guidaospiti.i
+ t/?da=fb\n\nCartella iCloud: Benvenuto ospite GUIDA project > Social > Set
+ timana 23-29 novembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel POV mezzanotte (IG + FB)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-3@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261126T090000Z
+DTEND:20261126T092000Z
+SUMMARY:Follow-up offerta (mancano 4 giorni)
+DESCRIPTION:Ciao! Ti ricordo solo che mancano pochi giorni: fino a lunedì 
+ 30 il Completo per [nome della casa] è a 49 € invece di 69 €. Se vuoi
+  te lo attivo io\, mi basta un ok 🙂\n\nCartella iCloud: Benvenuto ospit
+ e GUIDA project > Social > Settimana 23-29 novembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Follow-up offerta (mancano 4 giorni)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-4@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261128T100000Z
+DTEND:20261128T102000Z
+SUMMARY:Reel POV cena in un gruppo Facebook
+DESCRIPTION:Domenica sera\, ospiti appena rientrati: «Un posto tipico per 
+ cena\, aperto adesso?» 😅 Vi suona familiare?\n\nIo ho risolto con una 
+ guida digitale della casa: dentro ci sono i miei posti del cuore\, con un 
+ pulsante che apre il navigatore.\n\nSe volete vedere come sarebbe con la v
+ ostra casa\, scrivetemi in privato: vi preparo una demo gratuita.\n\nCarte
+ lla iCloud: Benvenuto ospite GUIDA project > Social > Settimana 23-29 nove
+ mbre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel POV cena in un gruppo Facebook
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-5@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261129T173000Z
+DTEND:20261129T174500Z
+SUMMARY:Reel POV chiavi in Prova (IG)
+DESCRIPTION:Ripubblicazione del Reel migliore. Su Instagram attiva PROVA (l
+ o vedono solo i non follower e non compare due volte sul profilo). Su Face
+ book non serve.\n\nINSTAGRAM:\nPOV: arrivano gli ospiti e non trovano le c
+ hiavi 🔑 Portone sbagliato\, cassetta introvabile\, codice che non va…
+  e tu sul divano.\n\nCon la guida digitale trovano tutto da soli: le istru
+ zioni passo passo\, anche con il video del portone.\n\nDa 29 €\, una vol
+ ta sola. Scrivimi in privato e ti preparo gratis la demo della tua casa.\n
+ \n#casavacanze #affittibrevi #hostitaliani #airbnbitalia #guidadigitale\n\
+ nCartella iCloud: Benvenuto ospite GUIDA project > Social > Settimana 23-2
+ 9 novembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel POV chiavi in Prova (IG)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-6@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261130T090000Z
+DTEND:20261130T092000Z
+SUMMARY:Ultimo giorno offerta
+DESCRIPTION:Solo a chi ha risposto «ci penso» o ha riaperto la demo:\n\nC
+ iao! Oggi è l'ultimo giorno dell'offerta a 49 € per la guida di [nome d
+ ella casa] 🙂 Se vuoi\, te la attivo entro stasera.\n\nCartella iCloud: 
+ Benvenuto ospite GUIDA project > Social > Settimana 23-29 novembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno offerta
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-48-7@guidaospiti.it
+DTSTAMP:20261123T100000Z
+DTSTART:20261130T103000Z
+DTEND:20261130T110000Z
+SUMMARY:Analisi della settimana
+DESCRIPTION:Scrivi a Claude nella chat social con le statistiche del pannel
+ lo e: messaggi\, risposte\, ordini.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Analisi della settimana
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
