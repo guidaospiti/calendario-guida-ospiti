@@ -1162,4 +1162,201 @@ DESCRIPTION:Analisi della settimana con Claude
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-0@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261207T100000Z
+DTEND:20261207T103000Z
+SUMMARY:Programma i due Reel della settimana
+DESCRIPTION:1) Mer 9 ore 19:30 · Reel «3 cose»\n2) Sab 12 ore 19:30 · R
+ eel «In automatico o fatta per la tua casa?»\nUna versione Instagram e u
+ na Facebook per ciascuno. Poi controlla che siano tra i programmati.\n\nIN
+ STAGRAM mercoledì\n3 cose che ogni host dovrebbe dare agli ospiti 👇\n\
+ n1️⃣ Il Wi-Fi da copiare con un tocco\n2️⃣ I rifiuti di oggi\, non
+  il calendario di tutto l'anno\n3️⃣ I tuoi posti del cuore\, con il ta
+ sto che li porta lì\n\nLa terza è quella che finisce nelle recensioni 
+ ⭐\n\nSalvalo per la prossima stagione 📌 E se vuoi vederle tutte e 3 n
+ ella guida della tua casa\, scrivimi: la demo è gratis.\n\n#casavacanze #
+ affittibrevi #hostitaliani #airbnbitalia #guidadigitale\n\nINSTAGRAM sabat
+ o\nDue guide per la stessa casa. Quale mandi ai tuoi ospiti? 👇\n\nA sin
+ istra: un modello uguale per tutti\, che compili tu.\nA destra: la guida d
+ ella tua casa\, con i colori della tua zona e i tuoi posti\, raccontati co
+ me li racconteresti tu.\n\nE la differenza più grande: la prepariamo noi\
+ , e tu la vedi gratis prima di decidere. Si paga una volta\, niente abbona
+ mento.\n\nScrivimi in privato: preparo la demo della tua casa 👋\n\n#cas
+ avacanze #affittibrevi #hostitaliani #airbnbitalia #guidadigitale\n\nCarte
+ lla iCloud: Benvenuto ospite GUIDA project > Social > Settimana 7-13 dicem
+ bre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Programma i due Reel della settimana
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-1@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261207T170000Z
+DTEND:20261207T172000Z
+SUMMARY:Giro profili (Lun 7) + nuovi follower
+DESCRIPTION:Apri la pagina Giro profili: 5 profili\, link e commento pronto
+ .\nPagina Giro profili (fissata nella barra laterale di Claude): https://c
+ laude.ai/artifact/FgkH3vp8RguJJAFJxKva8X\n\nSu Facebook commenta come Guid
+ a Ospiti.\n\nNUOVI FOLLOWER\nBuongiorno\, grazie per averci seguito 😊 P
+ reparo guide digitali per case vacanze: un link che l'ospite apre dal tele
+ fono con check-in\, Wi-Fi\, regole e i vostri consigli sulla zona. Se vi f
+ a piacere\, ve ne preparo una di prova della vostra casa\, gratis: io facc
+ io tutto\, voi la guardate.\n\nCartella iCloud: Benvenuto ospite GUIDA pro
+ ject > Social > Settimana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Lun 7) + nuovi follower
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-2@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261208T170000Z
+DTEND:20261208T172000Z
+SUMMARY:Giro profili (Mar 8) + nuovi follower
+DESCRIPTION:Apri la pagina Giro profili: 5 profili\, link e commento pronto
+ .\nPagina Giro profili (fissata nella barra laterale di Claude): https://c
+ laude.ai/artifact/FgkH3vp8RguJJAFJxKva8X\n\nSu Facebook commenta come Guid
+ a Ospiti.\n\nNUOVI FOLLOWER\nBuongiorno\, grazie per averci seguito 😊 P
+ reparo guide digitali per case vacanze: un link che l'ospite apre dal tele
+ fono con check-in\, Wi-Fi\, regole e i vostri consigli sulla zona. Se vi f
+ a piacere\, ve ne preparo una di prova della vostra casa\, gratis: io facc
+ io tutto\, voi la guardate.\n\nCartella iCloud: Benvenuto ospite GUIDA pro
+ ject > Social > Settimana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Mar 8) + nuovi follower
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-3@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261209T170000Z
+DTEND:20261209T172000Z
+SUMMARY:Giro profili (Mer 9) + nuovi follower
+DESCRIPTION:Apri la pagina Giro profili: 5 profili\, link e commento pronto
+ .\nPagina Giro profili (fissata nella barra laterale di Claude): https://c
+ laude.ai/artifact/FgkH3vp8RguJJAFJxKva8X\n\nSu Facebook commenta come Guid
+ a Ospiti.\n\nNUOVI FOLLOWER\nBuongiorno\, grazie per averci seguito 😊 P
+ reparo guide digitali per case vacanze: un link che l'ospite apre dal tele
+ fono con check-in\, Wi-Fi\, regole e i vostri consigli sulla zona. Se vi f
+ a piacere\, ve ne preparo una di prova della vostra casa\, gratis: io facc
+ io tutto\, voi la guardate.\n\nCartella iCloud: Benvenuto ospite GUIDA pro
+ ject > Social > Settimana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Mer 9) + nuovi follower
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-4@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261210T170000Z
+DTEND:20261210T172000Z
+SUMMARY:Giro profili (Gio 10) + nuovi follower
+DESCRIPTION:Apri la pagina Giro profili: 5 profili\, link e commento pronto
+ .\nPagina Giro profili (fissata nella barra laterale di Claude): https://c
+ laude.ai/artifact/FgkH3vp8RguJJAFJxKva8X\n\nSu Facebook commenta come Guid
+ a Ospiti.\n\nNUOVI FOLLOWER\nBuongiorno\, grazie per averci seguito 😊 P
+ reparo guide digitali per case vacanze: un link che l'ospite apre dal tele
+ fono con check-in\, Wi-Fi\, regole e i vostri consigli sulla zona. Se vi f
+ a piacere\, ve ne preparo una di prova della vostra casa\, gratis: io facc
+ io tutto\, voi la guardate.\n\nCartella iCloud: Benvenuto ospite GUIDA pro
+ ject > Social > Settimana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Gio 10) + nuovi follower
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-5@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261211T170000Z
+DTEND:20261211T172000Z
+SUMMARY:Giro profili (Ven 11) + nuovi follower
+DESCRIPTION:Apri la pagina Giro profili: 5 profili\, link e commento pronto
+ .\nPagina Giro profili (fissata nella barra laterale di Claude): https://c
+ laude.ai/artifact/FgkH3vp8RguJJAFJxKva8X\n\nSu Facebook commenta come Guid
+ a Ospiti.\n\nNUOVI FOLLOWER\nBuongiorno\, grazie per averci seguito 😊 P
+ reparo guide digitali per case vacanze: un link che l'ospite apre dal tele
+ fono con check-in\, Wi-Fi\, regole e i vostri consigli sulla zona. Se vi f
+ a piacere\, ve ne preparo una di prova della vostra casa\, gratis: io facc
+ io tutto\, voi la guardate.\n\nCartella iCloud: Benvenuto ospite GUIDA pro
+ ject > Social > Settimana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Ven 11) + nuovi follower
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-6@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261209T183000Z
+DTEND:20261209T184500Z
+SUMMARY:Esce il Reel «3 cose»: rispondi ai commenti
+DESCRIPTION:Nella prima ora rispondi a ogni commento e condividilo nelle st
+ orie.\n\nCartella iCloud: Benvenuto ospite GUIDA project > Social > Settim
+ ana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Esce il Reel «3 cose»: rispondi ai commenti
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-7@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261210T090000Z
+DTEND:20261210T091500Z
+SUMMARY:Controllo: il Reel di sabato è programmato?
+DESCRIPTION:Se non è tra i programmati\, programmalo adesso (cartella 4 - 
+ Sab 12).\n\nCartella iCloud: Benvenuto ospite GUIDA project > Social > Set
+ timana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Controllo: il Reel di sabato è programmato?
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-8@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261212T183000Z
+DTEND:20261212T184500Z
+SUMMARY:Esce il Reel confronto: rispondi ai commenti
+DESCRIPTION:Nella prima ora rispondi a ogni commento e condividilo nelle st
+ orie.\n\nCartella iCloud: Benvenuto ospite GUIDA project > Social > Settim
+ ana 7-13 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Esce il Reel confronto: rispondi ai commenti
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-50-9@guidaospiti.it
+DTSTAMP:20261207T100000Z
+DTSTART:20261214T090000Z
+DTEND:20261214T093000Z
+SUMMARY:Analisi della settimana con Claude
+DESCRIPTION:Manda a Claude: statistiche dal pannello («Copia per Claude»\
+ , 7 giorni)\, chi ti ha seguito dei 25 profili\, chi ha risposto.\n\nCarte
+ lla iCloud: Benvenuto ospite GUIDA project > Social > Settimana 7-13 dicem
+ bre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Analisi della settimana con Claude
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
