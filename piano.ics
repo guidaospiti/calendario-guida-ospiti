@@ -1656,4 +1656,34 @@ DESCRIPTION:Analisi della settimana con Claude
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-25@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261215T180000Z
+DTEND:20261215T181500Z
+SUMMARY:TikTok dal telefono: POV Capodanno
+DESCRIPTION:File «1 - Mar 15 - TikTok POV Capodanno.mp4» e didascalia in:
+  Social > Settimana 14-20 dicembre > TikTok.\nSolo dal telefono. Suono di 
+ tendenza al 10-20%.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TikTok dal telefono: POV Capodanno
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-26@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261218T180000Z
+DTEND:20261218T181500Z
+SUMMARY:TikTok dal telefono: POV Wi-Fi
+DESCRIPTION:File «2 - Ven 18 - TikTok POV Wi-Fi.mp4» e didascalia in: Soc
+ ial > Settimana 14-20 dicembre > TikTok.\nSolo dal telefono. Suono di tend
+ enza al 10-20%.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TikTok dal telefono: POV Wi-Fi
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
