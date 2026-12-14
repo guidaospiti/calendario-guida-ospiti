@@ -1406,4 +1406,254 @@ DESCRIPTION:TikTok: pianifica i video 11-12
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-0@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261214T100000Z
+DTEND:20261214T102000Z
+SUMMARY:Sosta Oplontina +7 giorni e Luci nei gruppi
+DESCRIPTION:1) Pannello > Statistiche guide > Sosta Oplontina: premi «+7 g
+ iorni» e manda ad Anna il messaggio che ti ha dato Claude.\n2) Condividi 
+ il Reel Luci d'Artista in 2-3 gruppi Facebook di host (come Guida Ospiti).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sosta Oplontina +7 giorni e Luci nei gruppi
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-1@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261214T140000Z
+DTEND:20261214T142000Z
+SUMMARY:Programma il Reel di mercoledì (POV Capodanno)
+DESCRIPTION:Mer 16 ore 19:30 · Reel POV Capodanno: usa i file -NUOVO (vers
+ ione con loop e «Scrivimi CASA»).\nInstagram e Facebook\, attiva «Caric
+ a alla massima qualità».\n\nCartella iCloud: Benvenuto ospite GUIDA proj
+ ect > Social > Settimana 14-20 dicembre > 2 - Mer 16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Programma il Reel di mercoledì (POV Capodanno)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-2@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261214T170000Z
+DTEND:20261214T172000Z
+SUMMARY:Giro profili (Lun 14\, sera): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Lun 14: fai i 5 di sera (c
+ opia commento\, apri il post\, incolla\, like a un altro post\, segui).\nN
+ essuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJAFJx
+ Kva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Lun 14\, sera): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-3@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261215T083000Z
+DTEND:20261215T085000Z
+SUMMARY:Giro profili (Mar 15\, mattina): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Mar 15: fai i 5 di mattina
+  (copia commento\, apri il post\, incolla\, like a un altro post\, segui).
+ \nNessuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJA
+ FJxKva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Mar 15\, mattina): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-4@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261215T170000Z
+DTEND:20261215T172000Z
+SUMMARY:Giro profili (Mar 15\, sera): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Mar 15: fai i 5 di sera (c
+ opia commento\, apri il post\, incolla\, like a un altro post\, segui).\nN
+ essuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJAFJx
+ Kva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Mar 15\, sera): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-5@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261216T083000Z
+DTEND:20261216T085000Z
+SUMMARY:Giro profili (Mer 16\, mattina): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Mer 16: fai i 5 di mattina
+  (copia commento\, apri il post\, incolla\, like a un altro post\, segui).
+ \nNessuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJA
+ FJxKva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Mer 16\, mattina): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-6@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261216T170000Z
+DTEND:20261216T172000Z
+SUMMARY:Giro profili (Mer 16\, sera): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Mer 16: fai i 5 di sera (c
+ opia commento\, apri il post\, incolla\, like a un altro post\, segui).\nN
+ essuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJAFJx
+ Kva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Mer 16\, sera): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-7@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261217T083000Z
+DTEND:20261217T085000Z
+SUMMARY:Giro profili (Gio 17\, mattina): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Gio 17: fai i 5 di mattina
+  (copia commento\, apri il post\, incolla\, like a un altro post\, segui).
+ \nNessuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJA
+ FJxKva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Gio 17\, mattina): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-8@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261217T170000Z
+DTEND:20261217T172000Z
+SUMMARY:Giro profili (Gio 17\, sera): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Gio 17: fai i 5 di sera (c
+ opia commento\, apri il post\, incolla\, like a un altro post\, segui).\nN
+ essuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJAFJx
+ Kva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Gio 17\, sera): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-9@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261218T083000Z
+DTEND:20261218T085000Z
+SUMMARY:Giro profili (Ven 18\, mattina): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Ven 18: fai i 5 di mattina
+  (copia commento\, apri il post\, incolla\, like a un altro post\, segui).
+ \nNessuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJA
+ FJxKva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Ven 18\, mattina): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-10@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261218T170000Z
+DTEND:20261218T172000Z
+SUMMARY:Giro profili (Ven 18\, sera): 5 host
+DESCRIPTION:Apri la pagina Giro profili\, giorno Ven 18: fai i 5 di sera (c
+ opia commento\, apri il post\, incolla\, like a un altro post\, segui).\nN
+ essuna domanda nei commenti.\nhttps://claude.ai/artifact/FgkH3vp8RguJJAFJx
+ Kva8X\nChi ti segue nei giorni dopo: mandalo a Claude.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giro profili (Ven 18\, sera): 5 host
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-20@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261216T183000Z
+DTEND:20261216T184500Z
+SUMMARY:Esce il Reel POV Capodanno: rispondi ai commenti
+DESCRIPTION:Nella prima ora rispondi a ogni commento e mettilo nelle storie
+ .\nTikTok: niente versione dal computer\, solo dal telefono.\n\nCartella i
+ Cloud: Benvenuto ospite GUIDA project > Social > Settimana 14-20 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Esce il Reel POV Capodanno: rispondi ai commenti
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-21@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261217T090000Z
+DTEND:20261217T091500Z
+SUMMARY:Controllo: il Reel di sabato è programmato?
+DESCRIPTION:Se non è tra i programmati\, programmalo adesso (cartella 4 - 
+ Sab 19).\n\nCartella iCloud: Benvenuto ospite GUIDA project > Social > Set
+ timana 14-20 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Controllo: il Reel di sabato è programmato?
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-22@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261219T183000Z
+DTEND:20261219T184500Z
+SUMMARY:Esce il Reel di sabato: rispondi ai commenti
+DESCRIPTION:Nella prima ora rispondi a ogni commento e mettilo nelle storie
+ .\n\nCartella iCloud: Benvenuto ospite GUIDA project > Social > Settimana 
+ 14-20 dicembre
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Esce il Reel di sabato: rispondi ai commenti
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-23@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T102000Z
+SUMMARY:Condividi i Reel della settimana in 2-3 gruppi Facebook
+DESCRIPTION:Condividi come Guida Ospiti il POV Capodanno e il Reel di sabat
+ o in 2-3 gruppi di host: su Facebook è quello che porta più visualizzazi
+ oni.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Condividi i Reel della settimana in 2-3 gruppi Facebook
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-social-51-24@guidaospiti.it
+DTSTAMP:20261214T090000Z
+DTSTART:20261221T090000Z
+DTEND:20261221T093000Z
+SUMMARY:Analisi della settimana con Claude
+DESCRIPTION:Apri Instagram\, Business Suite e TikTok Studio nel browser del
+ l'app: Claude legge i numeri.\nTu mandagli: aperture delle demo dal pannel
+ lo\, chi ti ha seguito dei 50 profili\, chi ha risposto.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Analisi della settimana con Claude
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
